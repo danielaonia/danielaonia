@@ -15,4 +15,4 @@ I’ve got a few projects pinned below, and one of my favorites is my [**Credit 
 * Always down to meet people from different backgrounds and learn how teams work
 * Likes to be productive in a cafe! Fave drinks are matcha latte and spanish latte!
 
-**Find me on:** [LinkedIn]([https://www.linkedin.com/in/daniela-onia/]) · [Email](mailto:[danielaonia.biz@gmail.com])
+**Find me on:** [LinkedIn](https://www.linkedin.com/in/daniela-onia/) · [Email](mailto:danielaonia.biz@gmail.com)
