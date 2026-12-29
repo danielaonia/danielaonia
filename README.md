@@ -8,7 +8,7 @@ If a process feels too manual or a dataset looks chaotic, I’m probably already
 
 My main stack is **Python** (pandas, NumPy, scikit-learn, Matplotlib), **Excel**, and **Google Sheets**. My go-to tools are **Google Colab** and **Notion** (for now) and I’m currently building more of projects.
 
-I’ve got a few projects pinned below, and one of my favorites is my [**Credit Default Prediction & Optimization**] study comparing from-scratch L-BFGS and Gradient Descent.
+I’ve got a few projects pinned below, and one of my favorites is my [**Credit Default Prediction & Optimization**]([https://github.com/danielaonia/credit-default-optimization]) study comparing from-scratch L-BFGS and Gradient Descent.
 
 **A little more about me:**
 * Currently balancing 3rd-year coursework, and student orgs
