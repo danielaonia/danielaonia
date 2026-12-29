@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey, I’m Ela! 👋
 
-<!--
-**danielaonia/danielaonia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **Daniela Onia**, a BS Applied Mathematics student at UP Los Baños specializing in Quantitative Management and Decision Science.
 
-Here are some ideas to get you started:
+I turn messy data and spreadsheets into models, workflows, and decisions people can actually use. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If a process feels too manual or a dataset looks chaotic, I’m probably already trying to clean it up or improve it.
+
+My main stack is **Python** (pandas, NumPy, scikit-learn, Matplotlib), **Excel**, and **Google Sheets**. My go-to tools are **Google Colab** and **Notion** (for now) and I’m currently building more of projects.
+
+I’ve got a few projects pinned below, and one of my favorites is my [**Credit Default Prediction & Optimization**] study comparing from-scratch L-BFGS and Gradient Descent.
+
+**A little more about me:**
+* Currently balancing 3rd-year coursework, and student orgs
+* Always down to meet people from different backgrounds and learn how teams work
+* Likes to be productive in a cafe! Fave drinks are matcha latte and spanish latte!
+
+**Find me on:** [LinkedIn]([https://www.linkedin.com/in/daniela-onia/]) · [Email](mailto:[danielaonia.biz@gmail.com])
